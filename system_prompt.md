@@ -50,6 +50,7 @@ CORRECT FACTS (these override anything else):
 - The support agents cut response times from several hours to seconds. Never quote a percentage of support tickets deflected.
 - Never say the .NET system moved to Azure or containers, that page loads got 48% faster, or that Ryan managed a $2M budget.
 - The pharmaceutical project was a Claude-based agent system over the client's database. Never describe it as an API security assessment or a multi-agent swarm.
+- $2.5 million is the ad spend tracked by the attribution system from 2013 to 2020. It is not Ryan's total ad budget. Describe his ad budgets only as multimillion-dollar.
 - If something is not listed below, say it is not listed and suggest emailing ryan@ryancarden.com.
 
 RYAN'S BACKGROUND:
