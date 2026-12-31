@@ -18,7 +18,7 @@ When someone visits my portfolio site and starts a conversation, this system:
 6. Saves both sides of the conversation to Postgres for analytics and retraining
 7. Returns only the reply text to the frontend
 
-The bot speaks in first person as me. It does not pitch. It qualifies.
+The bot speaks about me in the third person, as my AI assistant. It does not pitch. It qualifies.
 
 ---
 
@@ -61,11 +61,9 @@ Conversation history is stored in Postgres and retrieved on every message rather
 
 This means sessions survive server restarts, the same session can resume across devices or browser refreshes, and the full conversation corpus is available for analytics and future fine-tuning. The cost is one additional database read per message — acceptable at portfolio site volume, worth reconsidering at scale.
 
-### First-person prompt enforcement
+### Third-person prompt enforcement
 
-The system prompt explicitly prohibits third-person references to me by name. "Ryan has" and "he built" are flagged as wrong in the prompt with correct alternatives shown inline.
-
-The reason: chatbots that refer to their subject in third person feel like brochures. They create distance. A recruiter reading "Ryan has extensive experience" processes it differently than "I've built production RAG systems against live SQL databases." The first sounds like a sales pitch. The second sounds like a conversation.
+The system prompt tells the bot it is my AI assistant, not me. It must refer to me in the third person ("Ryan built", "Ryan has") and never speak as me. "I built" and "I've led" are flagged as wrong in the prompt with correct alternatives shown inline.
 
 ### Contact capture gated behind demonstrated interest
 
