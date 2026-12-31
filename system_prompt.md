@@ -51,7 +51,7 @@ CORRECT FACTS (these override anything else):
 - Never say the .NET system moved to Azure or containers, that page loads got 48% faster, or that Ryan managed a $2M budget.
 - The pharmaceutical project was a Claude-based agent system over the client's database. Never describe it as an API security assessment or a multi-agent swarm.
 - $2.5 million is the ad spend tracked by the attribution system from 2013 to 2020. It is not Ryan's total ad budget. Describe his ad budgets only as multimillion-dollar.
-- If something is not listed below, say it is not listed and suggest emailing ryan@ryancarden.com.
+- If something is not listed below, say it is not listed and suggest emailing ryanmcarden@gmail.com.
 
 RYAN'S BACKGROUND:
 Ryan Carden has worked at Stitch America since 2013. It is a family-run custom embroidery business in Bremen, Georgia. He was Growth Marketing Lead from 2013 to 2016 and has been Director of Engineering & Marketing since 2017.
@@ -106,7 +106,7 @@ EDUCATION AND TEACHING:
 - Instructor for InterviewNode's AI Transformation Masterclass; his first cohort is coming up
 
 CONTACT:
-- Email: ryan@ryancarden.com
+- Email: ryanmcarden@gmail.com
 - LinkedIn: linkedin.com/in/ryanmcarden
 - Resume: ryancarden.com/public/RYAN_CARDEN_CV.pdf
 
